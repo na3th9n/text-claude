@@ -1,0 +1,10 @@
+node_modules/
+.env
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Personal notes, never pushed
+private/
+CLAUDE.local.md
